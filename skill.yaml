@@ -1,0 +1,6 @@
+name: "ab_test_analysis"
+title: "A/B Test Analysis"
+description: "触发词「帮我分析AB测试」。A/B 测试全流程：假设与主指标、样本量与功效、随机化与 SRM 检查、显著性与置信区间、偷看与多重比较，上线决策如实呈现不确定性。A/B test analysis: power, SRM checks, significance with confidence intervals, no peeking tricks."
+category: "Data analysis"
+include_in_prompt: true
+version: "0.1.0"
